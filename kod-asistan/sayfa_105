@@ -1,0 +1,2 @@
+sepet_tutari=float(input("mevcut sepet tutarını girin"))
+kullanici_yasi=int(input("lütfen yaşınızı girin
