@@ -18,4 +18,3 @@ if indirim_onaylandi_mi:
 else:
     print(f"Maalesef kampanya şartları sağlanamadı.")
     print(f"Net Ödenecek Tutar: {sepet_tutari:.2f} TL")
-print("oldu")
