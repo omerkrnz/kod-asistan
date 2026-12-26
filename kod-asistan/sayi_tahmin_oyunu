@@ -10,7 +10,7 @@ while tahmin_hakki>0:
 	elif tahmin!=sayi:
 	    tahmin_hakki=tahmin_hakki-1
 	    print("yanlış tahmin")
-print("tahmin hakkınız bitti doğru sayı:", sayi)
+print("tahmin hakkınız bitti doğru sayı:", sayi) 
 
 
 	
